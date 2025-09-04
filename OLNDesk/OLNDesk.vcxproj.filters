@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Entry">
+      <UniqueIdentifier>{c29bac9c-8627-4156-9e8f-a772155b3283}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Runtime">
+      <UniqueIdentifier>{8a81dc46-1c8c-4033-9921-76eeeb74cd8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Runtime">
+      <UniqueIdentifier>{c8970c08-a6c2-4e9a-ba34-a99d7d843987}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Outlook">
+      <UniqueIdentifier>{ae9824de-2fbc-469a-9e41-c034bbe3309f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Addin">
+      <UniqueIdentifier>{d003e8a8-790c-4321-bd28-5d24a9093c58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Support">
+      <UniqueIdentifier>{4f906b61-3ee1-4681-bafb-f122060ecb54}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Support">
+      <UniqueIdentifier>{c8690c89-e873-4f79-bdf0-1b980184033b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Addin">
+      <UniqueIdentifier>{d8252069-90ea-4e7c-a614-ab0eb1ab502b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Outlook">
+      <UniqueIdentifier>{6ac9a3ed-4383-4727-b174-89914d1d8776}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Resources">
+      <UniqueIdentifier>{fb00cf5c-4063-423f-86e0-5aaf3c3f2f60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Addin\Ribbon">
+      <UniqueIdentifier>{4b9af30d-109c-42b0-a86c-154e6d77da13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Addin\Events">
+      <UniqueIdentifier>{fb7167f1-6678-48cc-9a03-de74295875e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Addin\Events">
+      <UniqueIdentifier>{b0fe686b-f87b-4779-9461-1fa877a9584b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\png">
+      <UniqueIdentifier>{ab4e4441-4547-44eb-83d9-7fe82fa2c7d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Addin\Ribbon\Actions">
+      <UniqueIdentifier>{656d350a-6ae1-4c5c-81b2-5c63e7fe4d39}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.c">
+      <Filter>Source Files\Entry</Filter>
+    </ClCompile>
+    <ClCompile Include="DllMgr.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Sdk.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="OutlookUtils.c">
+      <Filter>Source Files\Outlook</Filter>
+    </ClCompile>
+    <ClCompile Include="Exports.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="SecurityMgr.c">
+      <Filter>Source Files\Support</Filter>
+    </ClCompile>
+    <ClCompile Include="Addin.c">
+      <Filter>Source Files\Addin</Filter>
+    </ClCompile>
+    <ClCompile Include="Factory.c">
+      <Filter>Source Files\Addin</Filter>
+    </ClCompile>
+    <ClCompile Include="MemMgr.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="_IDTExtensibility2.c">
+      <Filter>Source Files\Addin</Filter>
+    </ClCompile>
+    <ClCompile Include="DbgTrace.c">
+      <Filter>Source Files\Support</Filter>
+    </ClCompile>
+    <ClCompile Include="ComUtils.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="StringMgr.c">
+      <Filter>Source Files\Support</Filter>
+    </ClCompile>
+    <ClCompile Include="IRibbonControl.c">
+      <Filter>Source Files\Outlook</Filter>
+    </ClCompile>
+    <ClCompile Include="IRibbonUI.c">
+      <Filter>Source Files\Outlook</Filter>
+    </ClCompile>
+    <ClCompile Include="IRibbonExtensibility.c">
+      <Filter>Source Files\Outlook</Filter>
+    </ClCompile>
+    <ClCompile Include="AppEvents.c">
+      <Filter>Source Files\Addin\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="ExplorersEvents.c">
+      <Filter>Source Files\Addin\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="InspectorsEvents.c">
+      <Filter>Source Files\Addin\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="_Explorer.c">
+      <Filter>Source Files\Outlook</Filter>
+    </ClCompile>
+    <ClCompile Include="VariantUtils.c">
+      <Filter>Source Files\Support</Filter>
+    </ClCompile>
+    <ClCompile Include="btnSaveMail.c">
+      <Filter>Source Files\Addin\Ribbon\Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="RcUtils.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="StrUtils.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="RibbonElements.c">
+      <Filter>Source Files\Addin</Filter>
+    </ClCompile>
+    <ClCompile Include="RegistryMgr.c">
+      <Filter>Source Files\Runtime</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Sdk.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="DllMgr.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Addin.h">
+      <Filter>Header Files\Addin</Filter>
+    </ClInclude>
+    <ClInclude Include="Factory.h">
+      <Filter>Header Files\Addin</Filter>
+    </ClInclude>
+    <ClInclude Include="SecurityMgr.h">
+      <Filter>Header Files\Support</Filter>
+    </ClInclude>
+    <ClInclude Include="OutlookUtils.h">
+      <Filter>Header Files\Outlook</Filter>
+    </ClInclude>
+    <ClInclude Include="MemMgr.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="_IDTExtensibility2.h">
+      <Filter>Header Files\Addin</Filter>
+    </ClInclude>
+    <ClInclude Include="ComUtils.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="DbgTrace.h">
+      <Filter>Header Files\Support</Filter>
+    </ClInclude>
+    <ClInclude Include="StringMgr.h">
+      <Filter>Header Files\Support</Filter>
+    </ClInclude>
+    <ClInclude Include="_Explorer.h">
+      <Filter>Header Files\Addin</Filter>
+    </ClInclude>
+    <ClInclude Include="VariantUtils.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Thread.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="RibbonElements.h">
+      <Filter>Header Files\Outlook</Filter>
+    </ClInclude>
+    <ClInclude Include="IRibbonUI.h">
+      <Filter>Header Files\Outlook</Filter>
+    </ClInclude>
+    <ClInclude Include="IRibbonExtensibility.h">
+      <Filter>Header Files\Outlook</Filter>
+    </ClInclude>
+    <ClInclude Include="IRibbonControl.h">
+      <Filter>Header Files\Outlook</Filter>
+    </ClInclude>
+    <ClInclude Include="AppEvents.h">
+      <Filter>Header Files\Addin\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="ExplorersEvents.h">
+      <Filter>Header Files\Addin\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="InspectorsEvents.h">
+      <Filter>Header Files\Addin\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="RcUtils.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="StrUtils.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="RegistryMgr.h">
+      <Filter>Header Files\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="OLNDesk.def">
+      <Filter>Source Files\Entry</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="OLNDesk.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
